@@ -6,7 +6,7 @@
   border-radius: 20px;
   width: 90px"
   >
- <span> Superseded (ADR 1) [ADR 5] </span>
+ <span> Superseded [ADR:5](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-5:-Verwendung-von-React-als-Frontend-Framework) </span>
 
 </div>
 
