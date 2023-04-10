@@ -1,11 +1,11 @@
-<div style="background-color: yellow;
+<div style="background-color: green;
   color: black;
   padding: 4px 8px;
   text-align: center;
   border-radius: 20px;
   width: 90px"
   >
- <span> Superseded (ADR 1) [ADR 5] </span>
+ <span> Accept </span>
 
 </div>
 
