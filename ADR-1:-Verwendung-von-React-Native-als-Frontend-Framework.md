@@ -1,14 +1,6 @@
 ### Status 
-<div style="background-color: yellow;
-  color: black;
-  padding: 4px 8px;
-  text-align: center;
-  border-radius: 20px;
-  width: 90px"
-  >
- <span> Superseded [ADR:5](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-5:-Verwendung-von-React-als-Frontend-Framework) </span>
 
-</div>
+ <span> Superseded [ADR:5](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-5:-Verwendung-von-React-als-Frontend-Framework) 
 
 _____________________________________________________ 
 ### Kontext
