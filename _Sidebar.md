@@ -1,6 +1,9 @@
-* [Home][home]
-* [ADR´s][techdocs]
+[Home](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki)
 
+<details>
+  <summary><a href="#">ADR´s</a></summary>
 
-[home]: https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki
-[techdocs]: https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-1:-Verwendung-von-React-Native-als-Frontend-Framework
+  - [ADR 1: Verwendung von React Native als Frontend Framework](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-3:-Verwendung-von-Node.js-als-Backend-Technologie)
+  - [ADR 2: Verwendung von React Bootstrap als Frontend CSS SCSS Framework](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-2:-Verwendung-von-React-Bootstrap-als-Frontend-CSS-SCSS-Framework)
+  - [ADR 3: Verwendung von Node.js als Backend Technologie](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-1:-Verwendung-von-React-Native-als-Frontend-Framework)
+</details>
