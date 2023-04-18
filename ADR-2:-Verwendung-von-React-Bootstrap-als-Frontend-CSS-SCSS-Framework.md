@@ -6,7 +6,7 @@
   border-radius: 20px;
   width: 80px"
   >
- <span> Superseded </span>
+ <span> Superseded [ADR 6](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-6:-Verwendung-von-Bootstrap-als-Frontend-CSS-SCSS-Framework) </span>
 </div>
 
 _____________________________________________________ 
