@@ -1,14 +1,6 @@
 ### Status 
-<div style="background-color: orange;
-  color: white;
-  padding: 4px 8px;
-  text-align: center;
-  border-radius: 20px;
-  width: 80px"
-  >
-Superseded [ADR 6](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-6:-Verwendung-von-Bootstrap-als-Frontend-CSS-SCSS-Framework)
-</div>
 
+Superseded [ADR 6](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-6:-Verwendung-von-Bootstrap-als-Frontend-CSS-SCSS-Framework)
 _____________________________________________________ 
 ### Kontext
 
