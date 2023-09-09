@@ -3,6 +3,15 @@ Welcome to the mi-web-technologien-beiboot-ss2023-Amythethird wiki!
 ## Komponenten und Funktionen
 
 
+
+## Verwendete Module in diesem Projekt
+* [React](https://react.dev/learn/start-a-new-react-project)
+  * Verwendete Script-Sprache : JavaScript
+  * ESLint
+  * CSS/SASS Framework: Bootstrap
+  * React Webcam als Kamera Modul für React Applicationen
+
+
 ## Entscheidungstabelle
 | Issue | Probleme                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | ADR | Zeit | Entscheidung                    |
 |-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|------|---------------------------------|
