@@ -93,7 +93,7 @@ Danach kann mit :
 werden. <br><br>
 
 Für die bearbeitung einer Anforderung sollte immer ein Issue angelegt werden, und beim anlegen eines Branches im namen dessen sein ```feature/issuexyz_Anpassung_YZ```. Bitte wie folgt bei jeder bearbeitung vorgehen damit ein Reibungsloses pushen/commiten/mergen gewährleistet ist:
-* Innerhalb des Branches bitte änderungen commiten und stagen. ``` git fetch -p ``` ``` git rebase -i origin/develop``` mit ```strg o ``` alle Commits des Branches picken und mit ``` strg x``` beenden. Danach wird der rebase durchgeführt und der branch ist wieder im Head. Wenn der Branch noch nie veröffentlicht wurde bitte ein ```git push --force-with-lease```ausführen.
+* Innerhalb des Branches bitte änderungen commiten und stagen. ``` git fetch -p ``` ``` git rebase -i origin/develop``` mit ```strg o ``` alle Commits des Branches picken und mit ``` strg x``` beenden (Bitte auf Console achten. Mit VIM sind die Befehle str x und str o hinfällig). Danach wird der rebase durchgeführt und der branch ist wieder im Head. Wenn der Branch noch nie veröffentlicht wurde bitte ein ```git push --force-with-lease```ausführen.
 
 * Pull/Merge-Request erstellen mit folgenden Inhalt: Was wurde umgesetzt, Wie wurden die Anpassungen gemacht, Wo kann man das testen? Dann noch jemanden aus der Gruppe auswählen der den Merge/Pull-Request bearbeiten soll.
 
