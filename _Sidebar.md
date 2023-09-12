@@ -1,6 +1,8 @@
 [Home](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki)
+[Wissenswertes](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki)
 
 <details>
+
   <summary><a href="#">ADR´s</a></summary>
 
   - [ADR 1: Verwendung von React Native als Frontend Framework](https://github.com/mi-classroom/mi-web-technologien-beiboot-ss2023-Amythethird/wiki/ADR-1:-Verwendung-von-React-Native-als-Frontend-Framework)
